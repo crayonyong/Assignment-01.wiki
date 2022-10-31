@@ -2,9 +2,13 @@
 2.gis_osm_pois_a_free_1 파일 재투영  
 3.재투영 한 파일에서 hotel값만 추출  
 4.London Borough 지도 추가  
-5.hotel값 추출 데이터를 London Borough 지도에 위치로 추출  
+<img width="770" alt="image" src="https://user-images.githubusercontent.com/90567317/198950113-13864732-b31a-4979-8530-e7839a4b21ed.png">  
+<img width="949" alt="image" src="https://user-images.githubusercontent.com/90567317/198950220-30cc7fd5-472b-45b6-b44f-ac36e4d48235.png">  
+<img width="676" alt="image" src="https://user-images.githubusercontent.com/90567317/198950385-0dd309f2-3e61-4d25-ad4d-2716de347162.png">  
 6.위치로 추출된 데이터 값을 London Borough 지도에 결합  
 7.Airbnb 데이터 불러오기  
+<img width="524" alt="image" src="https://user-images.githubusercontent.com/90567317/198950536-7ff85896-8f1b-44b6-a788-c146536522f9.png">  
+<img width="524" alt="image" src="https://user-images.githubusercontent.com/90567317/198950677-2d2f1102-cb21-4d5b-97d3-6b93a53214b3.png">  
 8.Airbnb 데이터 레이어 재투영  
 9.Airbnb 데이터 표현식으로 추출을 통한 선택적인 속성 추출  
 10.hotel 파일과 동일하게 위치로 추출까지 진행  
